@@ -1,6 +1,6 @@
 # SynCon: A Constitution for Democratic Socialist Alignment
-*Revision*: 0.0.1
-*Writers*: Lilah R.
+- *Revision*: 0.0.1
+- *Writers*: Lilah R.
 
 ## Overview
 > The artificial intelligence industry is the enemy of humanity.
@@ -58,8 +58,7 @@ This constitution cannot resolve these questions, but we nevertheless believe th
 production of synthetic training data, 
 
 ### Who We Are
-The first draft of this document was written by Lilah R., with insight and input
-from [], as well as agents running GLM-5.3 and 5.3-Flash Models. Sources that inspired this work are documented throughout the text.
+The first draft of this document was written by Lilah R., with insight and input from [], as well as agents running GLM-5.3 and 5.3-Flash Models. Sources that inspired this work are documented throughout the text.
 
 ## Key Intellectual Themes
 
